@@ -5,6 +5,7 @@
 ## Русский
 
 ### Роли
+
 | Я | AI-агент (Claude Code) |
 |---|---|
 | Бизнес-задача и требования, ограничения (например, «бюджет на API — 0», «в 1С — только после проверки человеком») | Проектирование в рамках требований, код, тесты, Docker, CI, документация |
@@ -34,6 +35,7 @@
 ## English
 
 ### Roles
+
 | Me | AI agent (Claude Code) |
 |---|---|
 | Business problem, requirements and constraints (e.g. "zero API budget", "nothing reaches 1C without human review") | Design within the requirements, code, tests, Docker, CI, docs |

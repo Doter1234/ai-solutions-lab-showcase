@@ -5,6 +5,7 @@
 ## Русский
 
 ### Компоненты
+
 | Компонент | Технологии | Назначение |
 |---|---|---|
 | **Integration Hub** | TypeScript, NestJS, Drizzle ORM, PostgreSQL | Центральная точка интеграции: вебхуки магазина, заказы, синхронизация с 1С, справочники и остатки, отгрузки, склады, CSV/Excel, журнал операций, роли операторов |
@@ -64,6 +65,7 @@
 ## English
 
 ### Components
+
 | Component | Technology | Role |
 |---|---|---|
 | **Integration Hub** | TypeScript, NestJS, Drizzle ORM, PostgreSQL | The integration point: shop webhooks, orders, 1C sync, catalog and stock, shipments, warehouses, CSV/Excel, operation log, operator roles |

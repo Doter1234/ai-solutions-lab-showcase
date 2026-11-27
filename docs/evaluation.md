@@ -28,6 +28,7 @@
 - **Подсчёт.** Каждое поле попадает ровно в одну категорию: верно и не тронуто / исправлено верно / исправлено неверно / ошибка пропущена / испорчено / выдумано. Подсчёт покрыт тестами. Названа ли ошибка поставщика в комментарии, проверено по ключевым словам и вручную.
 
 ### Результаты: 3 независимых прогона
+
 | Показатель | Прогон 1 | Прогон 2 | Прогон 3 |
 |---|---|---|---|
 | Ошибок распознавания у правил (все на сканах и фото) | 10 | 10 | 10 |
@@ -73,6 +74,7 @@ How well does the model in Claude Code, working over MCP, find and fix recogniti
 - **Scoring.** Every field lands in exactly one category: kept / fixed / wrong fix / missed / broken / invented. The scorer has tests. Whether a note names the supplier-side error was checked by keywords and by hand.
 
 ### Results: 3 independent runs
+
 | Measure | Run 1 | Run 2 | Run 3 |
 |---|---|---|---|
 | Recognition errors left by the rules (all on scans and photos) | 10 | 10 | 10 |

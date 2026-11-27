@@ -101,6 +101,7 @@ TypeScript, Vue 3, Nuxt 4, Node.js, NestJS, Drizzle ORM, PostgreSQL · Python 3.
 - **Ищу** удалённую работу Fullstack Developer (Vue.js / Node.js / NestJS).
 
 ## Скриншоты
+
 | Экран | Источник |
 |---|---|
 | [Заказы покупателя, созданные Hub](screenshots/onec-orders-from-hub.png), [номенклатура](screenshots/onec-products-demo.png) | **Настоящая 1С:Предприятие 8.5, учебная среда**, данные вымышленные. Баннер «Эта версия для разработчиков» — стандартное уведомление платформы |
