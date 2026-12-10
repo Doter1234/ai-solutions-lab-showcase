@@ -11,6 +11,8 @@ The portfolio holds three working business systems for a small trading company:
 
 Each system was built and checked end to end, and every result below says what it was verified against.
 
+**Live demo:** [ai-lab-admin.onrender.com](https://ai-lab-admin.onrender.com) — the admin panel on a free cloud stand. The accounting system there is a **1C MOCK** (a test double), not real 1C; acceptance on real 1C is described in the case studies. Sign-in on request. The service sleeps when idle: the first load takes about a minute.
+
 > **What this is.**
 > - **A personal portfolio project, not commercial work.** The company, products, documents and people are fictional.
 > - **1C testing used a training 1C environment, not a commercial deployment.** It ran on the real 1C:Enterprise 8.5 platform with a training database.
@@ -105,7 +107,7 @@ TypeScript, Vue 3, Nuxt 4, Node.js, NestJS, Drizzle ORM, PostgreSQL · Python 3.
 | Screen | Source |
 |---|---|
 | [Sales orders created by the Hub](screenshots/onec-orders-from-hub.png), [products](screenshots/onec-products-demo.png) | **Real 1C:Enterprise 8.5, training environment**, fictional data. The banner "this version is for developers" is the platform's standard notice |
-| [Shipped order](screenshots/admin-order-shipped.png), [stock by warehouse](screenshots/admin-products.png) | Hub admin panel (Nuxt 4), demo stack with a 1C test double |
+| [Overview](screenshots/admin-overview.png), [problems](screenshots/admin-problems.png), [shipped order](screenshots/admin-order-shipped.png), [stock by warehouse](screenshots/admin-products.png) | Hub admin panel (Nuxt 4), clean demo stack with a 1C test double |
 | [Incoming documents](screenshots/docproc-documents.png), [approved document sent to 1C](screenshots/docproc-document-approved.png) | Demo stack with a 1C test double: the 1C document number shown comes from the double |
 | [Proposals awaiting a decision](screenshots/assistant-pending.png), [assistant journal](screenshots/assistant-journal.png) | Demo stack with a 1C test double |
 | [n8n alert flow](screenshots/n8n-alerts-workflow.png), [daily digest](screenshots/n8n-daily-report-workflow.png), [alert email](screenshots/n8n-alert-email-mailpit.png) | n8n on a test stand; the email was caught by Mailpit, a local test mail server |
