@@ -11,7 +11,7 @@ The portfolio holds three working business systems for a small trading company:
 
 Each system was built and checked end to end, and every result below says what it was verified against.
 
-**Live demo:** [ai-lab-admin.onrender.com](https://ai-lab-admin.onrender.com) — the admin panel on a free cloud stand. The accounting system there is a **1C MOCK** (a test double), not real 1C; acceptance on real 1C is described in the case studies. Sign-in on request. The service sleeps when idle: the first load takes about a minute.
+**Live demo:** [ai-lab-admin.onrender.com](https://ai-lab-admin.onrender.com) — the admin panel on a free cloud stand. The accounting system there is a **1C MOCK** (a test double), not real 1C; acceptance on real 1C is described in the case studies. Read-only sign-in: `demo@example.com` / `demo-viewer-2026` — the login page has a fill-in button («Подставить»); the panel is in Russian. The service sleeps when idle: the first load takes about a minute.
 
 > **What this is.**
 > - **A personal portfolio project, not commercial work.** The company, products, documents and people are fictional.
