@@ -37,7 +37,7 @@ Integration Hub — сервис между магазином и 1С:
   - склады (3.0) — 17 из 17;
   - поступления (4.0) — 20 из 20 (25.11.2026).
 - В том числе проверено: создание и проведение документов, пометка удаления при отмене, отказ без повтора при неизвестном артикуле. После каждой приёмки остатки возвращались к исходным, документы не удалялись.
-- **Автотесты Hub:** 119 unit, 79 e2e на PostgreSQL, 34 теста тестовых двойников, 24 UI-теста против работающего Hub, 5 приёмочных тестов n8n (на тестовом стенде Telegram и почты).
+- **Автотесты Hub:** 138 unit, 96 e2e на PostgreSQL, 40 тестов тестовых двойников, 25 UI-тестов против работающего Hub, 5 приёмочных тестов n8n (на тестовом стенде Telegram и почты).
 - Скриншоты: [заказы в 1С, созданные Hub](../screenshots/onec-orders-from-hub.png), [номенклатура в 1С](../screenshots/onec-products-demo.png) — **настоящая 1С**. Админ-панель: [отгруженный заказ](../screenshots/admin-order-shipped.png), [остатки](../screenshots/admin-products.png), уведомления n8n: [процесс](../screenshots/n8n-alerts-workflow.png), [письмо](../screenshots/n8n-alert-email-mailpit.png) — **Hub на стенде с MOCK 1С**.
 
 ## Как организована AI-разработка
@@ -72,7 +72,7 @@ Integration Hub — сервис между магазином и 1С:
 
 **Results.**
 - Acceptance tests against the **real 1C platform**: contract 1.1 (4 scenarios), 2.x (8/8), warehouses (17/17), supplier receipts (20/20).
-- Hub test suite: 119 unit, 79 e2e, 34 test-double tests, 24 UI and 5 n8n acceptance tests.
+- Hub test suite: 138 unit, 96 e2e, 40 test-double tests, 25 UI and 5 n8n acceptance tests.
 
 **AI-assisted delivery.**
 - I set the business requirements, made the architecture decisions and accepted the results.

@@ -47,7 +47,7 @@
   - В двух документах с ошибкой самого поставщика (неверный итог, неверный БИН) модель **8 из 8 раз в каждом прогоне** оставила замечание и ни разу не подогнала поля под проверку.
 
   Методика и сырые данные: [docs/evaluation.md](../docs/evaluation.md).
-- 80 автотестов, в том числе OCR; в CI OCR-тесты пропускать запрещено.
+- 81 автотест, в том числе OCR; в CI OCR-тесты пропускать запрещено.
 - Скриншоты: [входящие документы](../screenshots/docproc-documents.png), [утверждённый документ, переданный в 1С](../screenshots/docproc-document-approved.png). Это **стенд с MOCK 1С**: номер документа 1С на экране выдан тестовым двойником. Скриншот поступления в самой 1С будет снят при следующем запуске платформы.
 
 ## Как организована AI-разработка
@@ -79,7 +79,7 @@
   - of 10 recognition errors, **8–9 were fixed correctly** and the rest were flagged for the reviewer;
   - **0 wrong edits and 0 correct fields changed** in all runs;
   - on documents whose own data is wrong (total, tax ID), the model left a note **8/8 times in every run** and never bent fields to pass a check.
-- 80 automated tests, OCR included.
+- 81 automated tests, OCR included.
 
 **AI-assisted delivery.**
 - I set the goal and the "no paid services" constraint, and drew the line between automation and human decisions.

@@ -1,8 +1,8 @@
-# Fullstack Portfolio: Vue / Nuxt · Node.js / NestJS · Integrations
+# Portfolio: Systems Analysis · 1C Integrations · AI Automation
 
 [Русская версия](README.ru.md) · [Source of this page on GitHub](https://github.com/Doter1234/ai-solutions-lab-showcase)
 
-**Fullstack Developer (Vue.js / Node.js / NestJS)**, open to remote work.
+**Systems Analyst (integrations and AI automation)**, open to remote work. I am moving into the role from frontend development (Vue, TypeScript).
 
 The portfolio holds three working business systems for a small trading company:
 - a **NestJS** integration hub with a **Nuxt 4** admin panel that connects an online shop to **1C:Enterprise**;
@@ -12,6 +12,10 @@ The portfolio holds three working business systems for a small trading company:
 Each system was built and checked end to end, and every result below says what it was verified against.
 
 **Live demo:** [ai-lab-admin.onrender.com](https://ai-lab-admin.onrender.com) — the admin panel on a free cloud stand. The accounting system there is a **1C MOCK** (a test double), not real 1C; acceptance on real 1C is described in the case studies. Read-only sign-in: `demo@example.com` / `demo-viewer-2026` — the login page has a fill-in button («Подставить»); the panel is in Russian. The service sleeps when idle: the first load takes about a minute.
+
+[![Integration Hub promo video, 49 seconds, no sound](screenshots/promo-poster.png)](video/promo.mp4)
+
+**Video, 49 seconds, no sound, captions in Russian:** [a shop order, a 1C failure, a supplier invoice and the AI assistant](video/promo.mp4). The screens come from the demo stand with a **1C MOCK** and fictional data; one shot shows a training database on real 1C and is labelled as such.
 
 > **What this is.**
 > - **A personal portfolio project, not commercial work.** The company, products, documents and people are fictional.
@@ -29,16 +33,16 @@ Each system was built and checked end to end, and every result below says what i
 
 ![The assistant proposes, a person confirms](screenshots/assistant-pending.png)
 
-## What it shows for a fullstack role
+## What is inside, technically
 - **Backend (Node.js, NestJS, PostgreSQL, Drizzle ORM).**
   - Webhooks with HMAC signatures and replay protection, taken in exactly once.
   - A transactional outbox with retries.
   - A REST API with operator roles and sessions.
-  - 119 unit and 79 end-to-end tests on a real PostgreSQL.
+  - 138 unit and 96 end-to-end tests on a real PostgreSQL.
 - **Frontend (Vue 3, Nuxt 4, TypeScript).**
   - An operator admin panel: orders, stock, problems with retry, webhooks, operation log, document review, decisions on assistant proposals.
   - Server routes act as a backend-for-frontend: the session token sits in an httpOnly cookie and writes require a CSRF header.
-  - 24 Playwright UI tests against a running backend.
+  - 25 Playwright UI tests against a running backend.
 - **Integrations.** 1C:Enterprise (HTTP service, OData), n8n (Telegram, email), MCP for an AI client.
 - **Engineering.** Docker Compose, a GitHub Actions pipeline per service (lint, typecheck, tests, build), secret scanning with gitleaks.
 
@@ -100,7 +104,7 @@ TypeScript, Vue 3, Nuxt 4, Node.js, NestJS, Drizzle ORM, PostgreSQL · Python 3.
   - business requirements;
   - architecture decisions (integration contract, ports and adapters, BFF with httpOnly sessions, human in the loop);
   - organising AI-driven delivery and accepting the results.
-- **Looking for:** a remote Fullstack Developer role (Vue.js / Node.js / NestJS).
+- **Looking for:** a remote Systems Analyst role in integrations and AI automation. I have not held an analyst position yet; my development background helps me speak the same language as the team.
 
 ## Screenshots
 
